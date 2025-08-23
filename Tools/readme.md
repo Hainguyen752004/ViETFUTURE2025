@@ -50,3 +50,55 @@ Ví dụ: đổi tất cả các đối tượng có `id = 0` thành `id = 4`.
 |---------------------------------|
 | ```Đã xử lý xong: D:/convert_data/dataPlate/labels/test → D:/convert_data/convert/labels/test``` |
 
+##  Đếm số lượng ảnh trong thư mục
+
+Script này giúp **đếm tổng số ảnh** trong một thư mục (bao gồm cả thư mục con), đồng thời thống kê theo từng định dạng ảnh.
+
+---
+
+### Cấu hình
+
+| Biến          | Ý nghĩa                                   | Ví dụ giá trị                                               |
+|---------------|-------------------------------------------|-------------------------------------------------------------|
+| `folder_path` | Đường dẫn tới thư mục chứa ảnh cần đếm     | `Vehicles-coco.v2i.yolov11 (1)/train/images`                |
+| `image_extensions` | Các định dạng ảnh được hỗ trợ        | `.jpg, .jpeg, .png, .bmp, .webp`                            |
+
+---
+
+###  Cách hoạt động
+
+| Bước | Mô tả                                                                 |
+|------|------------------------------------------------------------------------|
+| 1    | Duyệt toàn bộ file trong `folder_path` và các thư mục con.            |
+| 2    | Kiểm tra đuôi file có thuộc `image_extensions` hay không.             |
+| 3    | Nếu hợp lệ → tăng `total` và cộng dồn vào thống kê từng loại ảnh.     |
+| 4    | In ra **tổng số ảnh** và **số lượng theo từng định dạng**.            |
+
+---
+
+### Ví dụ
+
+| Trạng thái | Nội dung hiển thị                                                |
+|------------|------------------------------------------------------------------|
+| **Output** | ```📸 Tổng số ảnh: 125``` <br>```  - .jpg: 100 ảnh``` <br>```  - .png: 25 ảnh``` |
+
+---
+
+### Cách dùng
+
+| Bước | Hướng dẫn                                                                 |
+|------|----------------------------------------------------------------------------|
+| 1    | Mở file Python và chỉnh sửa `folder_path` để trỏ đến thư mục chứa ảnh.   |
+| 2    | Chạy script bằng lệnh: <br>```bash<br>python count_images.py<br>```      |
+| 3    | Xem kết quả thống kê trên màn hình.                                      |
+
+---
+
+### Kết quả
+
+| Ý nghĩa kết quả |
+|-----------------|
+| Hiển thị **tổng số ảnh** tìm thấy trong thư mục (bao gồm thư mục con). |
+| Hiển thị chi tiết số lượng ảnh theo từng định dạng (`.jpg`, `.png`, ...). |
+
+
