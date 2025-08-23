@@ -101,4 +101,55 @@ Script này giúp **đếm tổng số ảnh** trong một thư mục (bao gồm
 | Hiển thị **tổng số ảnh** tìm thấy trong thư mục (bao gồm thư mục con). |
 | Hiển thị chi tiết số lượng ảnh theo từng định dạng (`.jpg`, `.png`, ...). |
 
+## Countclass
+
+Script này giúp **thống kê số lượng object** và **số lượng ảnh chứa mỗi class** từ các file nhãn YOLO (.txt).
+
+---
+
+### Cấu hình
+
+| Biến            | Ý nghĩa                                          | Ví dụ giá trị              |
+|-----------------|--------------------------------------------------|----------------------------|
+| `label_folder`  | Đường dẫn tới thư mục chứa file nhãn `.txt`      | `5class/train/labels`      |
+
+---
+
+### Cách hoạt động
+
+| Bước | Mô tả                                                                 |
+|------|------------------------------------------------------------------------|
+| 1    | Duyệt tất cả file `.txt` trong thư mục `label_folder`.                |
+| 2    | Đọc từng dòng (theo format YOLO: `class_id x_center y_center width height`). |
+| 3    | Đếm tổng số **object** cho mỗi `class_id`.                           |
+| 4    | Ghi nhận số **ảnh chứa class** (mỗi ảnh tính 1 lần cho mỗi class).   |
+| 5    | In ra kết quả thống kê.                                               |
+
+---
+
+### Ví dụ
+
+| Trạng thái | Nội dung hiển thị                                                |
+|------------|------------------------------------------------------------------|
+| **Output** | ```Tổng số ảnh có nhãn: 250``` <br><br>```Số lượng object theo class:``` <br>```Class 0: 530 objects``` <br>```Class 1: 412 objects``` <br><br>```Số lượng ảnh chứa mỗi class:``` <br>```Class 0: 210 images``` <br>```Class 1: 178 images``` |
+
+---
+
+### Cách dùng
+
+| Bước | Hướng dẫn                                                                 |
+|------|----------------------------------------------------------------------------|
+| 1    | Mở file Python và chỉnh sửa `label_folder` để trỏ đến thư mục nhãn.       |
+| 2    | Chạy script bằng lệnh: <br>```bash<br>python count_labels.py<br>```       |
+| 3    | Xem kết quả thống kê trên màn hình.                                       |
+
+---
+
+###Kết quả
+
+| Ý nghĩa kết quả |
+|-----------------|
+| **Tổng số ảnh có nhãn** → số file `.txt` hợp lệ có chứa object. |
+| **Số lượng object theo class** → tổng số đối tượng thuộc mỗi class. |
+| **Số lượng ảnh chứa mỗi class** → số ảnh trong đó class xuất hiện ít nhất một lần. |
 
