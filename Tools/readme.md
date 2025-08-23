@@ -145,7 +145,7 @@ Script này giúp **thống kê số lượng object** và **số lượng ảnh
 
 ---
 
-###Kết quả
+### Kết quả
 
 | Ý nghĩa kết quả |
 |-----------------|
