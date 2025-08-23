@@ -33,7 +33,7 @@
 
 ---
 
-## 3️⃣ Tiến độ & Deadline
+##  Tiến độ & Deadline
 
 | Tuần sau (trước T5)     | Tuần sau (trước CN)          |
 |--------------------------|------------------------------|
@@ -42,7 +42,7 @@
 
 ---
 
-## ✅ Ghi chú thêm
+##  Ghi chú thêm
 - Dữ liệu sau khi gán nhãn cần **giữ format YOLOv5/v8** (`.txt` cho nhãn, `.jpg/.png` cho ảnh).  
 - Nên lưu theo cấu trúc:  
 dataset/
