@@ -1,5 +1,5 @@
 # trong này là mấy cái tools đọc ảnh nhé
-##  đầu tiên là Main.py
+##  Main.py
 Script này giúp **thay đổi ID nhãn** trong các file nhãn định dạng YOLO (.txt).  
 Ví dụ: đổi tất cả các đối tượng có `id = 0` thành `id = 4`.
 ---
