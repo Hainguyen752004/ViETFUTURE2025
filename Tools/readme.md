@@ -80,7 +80,7 @@ Script này giúp **đếm tổng số ảnh** trong một thư mục (bao gồm
 
 | Trạng thái | Nội dung hiển thị                                                |
 |------------|------------------------------------------------------------------|
-| **Output** | ```📸 Tổng số ảnh: 125``` <br>```  - .jpg: 100 ảnh``` <br>```  - .png: 25 ảnh``` |
+| **Output** | ``` Tổng số ảnh: 125``` <br>```  - .jpg: 100 ảnh``` <br>```  - .png: 25 ảnh``` |
 
 ---
 
@@ -89,7 +89,7 @@ Script này giúp **đếm tổng số ảnh** trong một thư mục (bao gồm
 | Bước | Hướng dẫn                                                                 |
 |------|----------------------------------------------------------------------------|
 | 1    | Mở file Python và chỉnh sửa `folder_path` để trỏ đến thư mục chứa ảnh.   |
-| 2    | Chạy script bằng lệnh: <br>```bash<br>python count_images.py<br>```      |
+| 2    | Chạy script bằng lệnh: <br>```bash<br>python totalimages.py<br>```      |
 | 3    | Xem kết quả thống kê trên màn hình.                                      |
 
 ---
@@ -140,7 +140,7 @@ Script này giúp **thống kê số lượng object** và **số lượng ảnh
 | Bước | Hướng dẫn                                                                 |
 |------|----------------------------------------------------------------------------|
 | 1    | Mở file Python và chỉnh sửa `label_folder` để trỏ đến thư mục nhãn.       |
-| 2    | Chạy script bằng lệnh: <br>```bash<br>python count_labels.py<br>```       |
+| 2    | Chạy script bằng lệnh: <br>```bash<br>python countclass.py<br>```       |
 | 3    | Xem kết quả thống kê trên màn hình.                                       |
 
 ---
