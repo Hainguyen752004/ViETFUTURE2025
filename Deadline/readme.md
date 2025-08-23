@@ -44,13 +44,9 @@
 
 ##  Ghi chú thêm
 - Dữ liệu sau khi gán nhãn cần **giữ format YOLOv5/v8** (`.txt` cho nhãn, `.jpg/.png` cho ảnh).  
-- Nên lưu theo cấu trúc:  
-dataset/
-├── images/
-│ ├── train/
-│ └── val/
-└── labels/
-├── train/
-└── val/
-Cuối tuần làm **check chung** để tránh thiếu nhãn.  
+- Nên lưu theo cấu trúc:
+
+<img width="197" height="293" alt="image" src="https://github.com/user-attachments/assets/28838041-4c26-4495-a428-edd93d5414c1" />
+
+- Cuối tuần làm **check chung** để tránh thiếu nhãn.  
 
