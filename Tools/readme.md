@@ -50,7 +50,7 @@ Ví dụ: đổi tất cả các đối tượng có `id = 0` thành `id = 4`.
 |---------------------------------|
 | ```Đã xử lý xong: D:/convert_data/dataPlate/labels/test → D:/convert_data/convert/labels/test``` |
 
-##  Đếm số lượng ảnh trong thư mục
+## Totalimages
 
 Script này giúp **đếm tổng số ảnh** trong một thư mục (bao gồm cả thư mục con), đồng thời thống kê theo từng định dạng ảnh.
 
