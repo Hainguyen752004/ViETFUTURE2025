@@ -2,7 +2,7 @@ import os
 from collections import defaultdict
 
 # Đường dẫn tới thư mục label
-label_folder = '5class/train/labels' 
+label_folder = 'bus/labels/train'
 
 # Đếm số lượng object và số ảnh chứa mỗi class
 object_count = defaultdict(int)

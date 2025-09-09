@@ -1,33 +1,49 @@
 import os
+import shutil
 
 # === CẤU HÌNH NHẬP XUẤT ===
-input_dir = r'D:/convert_data/dataPlate/labels/test'         # 🔁 Đường dẫn gốc chứa các file txt cần xử lý
-output_dir = r'D:/convert_data/convert/labels/test'  # 🆕 Thư mục bạn muốn xuất ra
+input_labels = r"train\labels"
+input_images = r"train\images"
 
-original_id = '0'
-new_id = '4'
+output_labels = r"bus\labels\train"
+output_images = r"bus\images\train"
 
-os.makedirs(output_dir, exist_ok=True)
+original_id = "0"
+new_id = "1"
+
+os.makedirs(output_labels, exist_ok=True)
+os.makedirs(output_images, exist_ok=True)
 
 # === CHUYỂN ĐỔI FILE ===
-for file in os.listdir(input_dir):
-    if not file.endswith('.txt'):
+for file in os.listdir(input_labels):
+    if not file.endswith(".txt"):
         continue
 
-    input_path = os.path.join(input_dir, file)
-    output_path = os.path.join(output_dir, file)
+    input_label_path = os.path.join(input_labels, file)
+    output_label_path = os.path.join(output_labels, file)
 
-    with open(input_path, 'r') as f:
+    with open(input_label_path, "r") as f:
         lines = f.readlines()
 
     new_lines = []
     for line in lines:
         parts = line.strip().split()
-        if parts[0] == original_id:
+        if parts[0] == original_id:   # ✅ chỉ giữ class cần
             parts[0] = new_id
-        new_lines.append(' '.join(parts) + '\n')
+            new_lines.append(" ".join(parts) + "\n")
 
-    with open(output_path, 'w') as f:
-        f.writelines(new_lines)
+    # ❌ Nếu không có class nào cần thì bỏ qua
+    if new_lines:
+        # Ghi file label mới
+        with open(output_label_path, "w") as f:
+            f.writelines(new_lines)
 
-print(f"✅ Đã xử lý xong: {input_dir} → {output_dir}")
+        # Copy ảnh tương ứng
+        image_name = os.path.splitext(file)[0]
+        for ext in [".jpg", ".png", ".jpeg"]:
+            input_image_path = os.path.join(input_images, image_name + ext)
+            if os.path.exists(input_image_path):
+                shutil.copy(input_image_path, output_images)
+                break
+
+print(f"✅ Đã xử lý xong: {input_labels} → {output_labels}")

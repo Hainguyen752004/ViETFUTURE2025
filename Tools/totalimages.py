@@ -18,5 +18,5 @@ def count_images(folder_path):
 
 # Đổi path tại đây cho phù hợp
 if __name__ == "__main__":
-    folder_path = "Vehicles-coco.v2i.yolov11 (1)/train/images"
+    folder_path = "Tools/images/train"
     count_images(folder_path)

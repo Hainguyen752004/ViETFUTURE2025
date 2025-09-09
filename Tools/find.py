@@ -2,9 +2,9 @@ import os
 import shutil
 
 # ==== cấu hình ====
-class_id_to_keep = 0   # ID class muốn lọc (vd 1 = Car)
-labels_dir = "Vehicles-coco.v2i.yolov11 (1)/train/labels"
-images_dir = "Vehicles-coco.v2i.yolov11 (1)/train/images"
+class_id_to_keep = 5   # ID class muốn lọc (vd 1 = Car)
+labels_dir = "Tools/convert/labels/train"
+images_dir = "Tools/convert/images/train"
 
 # Thư mục output (giữ cấu trúc YOLO)
 output_images_dir = f"filtered/images/train"
