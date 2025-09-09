@@ -5,11 +5,11 @@ import shutil
 input_labels = r"train\labels"
 input_images = r"train\images"
 
-output_labels = r"bus\labels\train"
-output_images = r"bus\images\train"
+output_labels = r"yel\labels\train"
+output_images = r"yel\images\train"
 
 original_id = "0"
-new_id = "1"
+new_id = "7"
 
 os.makedirs(output_labels, exist_ok=True)
 os.makedirs(output_images, exist_ok=True)

@@ -5,14 +5,14 @@ import random
 # ======================
 # CONFIG
 # ======================
-DATASET_DIR = r"bus"  # dataset gốc chỉ có "train"
-OUTPUT_DIR = r"filtered\bus"  # dataset sau khi chia
+DATASET_DIR = r"yel"  # dataset gốc chỉ có "train"
+OUTPUT_DIR = r"filtered\yellow"  # dataset sau khi chia
 
 # số lượng object mong muốn
 TARGETS = {
-    "train": {"1": 9000},
-    "valid": {"1": 2000},
-    "test":  {"1": 1000},
+    "train": {"7": 5000},
+    "valid": {"7": 1200},
+    "test":  {"7": 5000},
 }
 
 
